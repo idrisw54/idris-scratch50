@@ -1,0 +1,2 @@
+# Idris
+print('ok')
